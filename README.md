@@ -42,7 +42,7 @@ export default function RootLayout({
 Create a home page app/page.tsx with some initial content:
 
 export default function Page() {
-  return <h1>Hello, Next.js!</h1>
+  return <h1>HIDDEN-GOOD, Next.js!</h1>
 }
 
 
